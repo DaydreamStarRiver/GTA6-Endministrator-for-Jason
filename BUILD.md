@@ -1,8 +1,17 @@
 # 从源码构建 / Build from source
 
-使用 `AdminF-Source-v1.0.0-beta.1.zip`。Windows x64 上准备 Python 3.11+、Rust GNU、Cargo、MinGW-w64 G++、DXC 和 ViceHook SDK。把工具加入 PATH，并将 DXC 指向 dxc.exe。输出目录必须尚不存在。
+使用 `AdminF-Source-v1.0.0-beta.2.zip`。Windows x64 上准备 Python 3.11+、Rust GNU、Cargo、MinGW-w64 G++、DXC 和 ViceHook SDK。把工具加入 PATH，并将 DXC 指向 dxc.exe。输出目录必须尚不存在。
 
 Use the matching Source archive on Windows x64. Put Python 3.11+, Rust targeting x86_64-pc-windows-gnu, Cargo, MinGW-w64 G++ and DXC on PATH. Set DXC to the shader compiler executable. Supply the ViceHook SDK with inc/nativecaller.h and lib/ViceHook.lib. Use fresh output directories.
+
+本版使用 Continued 1.1.3 与 ViceHook SDK 0.37.0。先获取固定版本的 FidelityFX 文件，脚本会校验 SHA-256。
+
+The reference build uses Continued 1.1.3 and ViceHook SDK 0.37.0. Fetch the pinned FidelityFX inputs before running the build. The script checks each file's SHA-256.
+
+~~~powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\snapshot\vodka\scripts\fetch-ffx.ps1 -Dest D:\Build\ffx
+$env:LARP_FFX_DIR = 'D:\Build\ffx'
+~~~
 
 ~~~powershell
 python -B .\scripts\runtime.py build .\snapshot D:\SDK\ViceHook D:\Build\AdminF -j 8

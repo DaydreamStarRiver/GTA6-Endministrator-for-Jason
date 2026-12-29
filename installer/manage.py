@@ -74,7 +74,7 @@ def verify(folder):
     need(b"lab_male16" in rt_bytes and b"lab_fp_v2" in rt_bytes, "Wrong build vodka-AdminF.exe")
     need(b"lab_male16" in (folder / "Endmin.asi").read_bytes(), "Wrong build Endmin.asi")
     need(b"lab_fp_v2" in (folder / "HeadCam.asi").read_bytes(), "Wrong build HeadCam.asi")
-    need(b"si_face_v4" not in rt_bytes and b"AdminF-v1.0.0-beta.1" in rt_bytes, "Wrong standalone runtime")
+    need(b"si_face_v4" not in rt_bytes and b"b2676aa6-AdminF-v1.0.0-beta.2" in rt_bytes, "Wrong standalone runtime")
     return hashes
 
 
@@ -362,7 +362,10 @@ def main():
         print("Checksums OK")
         return
     app = plain(a.app)
-    need(plain(app / "vodka.exe").is_file(), "Specify the folder containing the original vodka.exe")
+    if a.action == "install":
+        need(plain(app / "vodka-continued.exe").is_file(), "Select the Continued 1.1.3 folder containing vodka-continued.exe. For VODKA 0.9.0 use AdminF beta.1.")
+    else:
+        need(any(plain(app / n).is_file() for n in ("vodka-continued.exe", "vodka.exe")), "Select the original runtime folder")
     tasks = subprocess.check_output([str(Path(os.environ["SystemRoot"]) / "System32/tasklist.exe"), "/fo", "csv", "/nh"]).lower()
     need(
         b'"' in tasks and not re.search(rb'(?im)^"(vodka[^"]*|game_scarlett_master|customcharacters|vicepeds[^"]*)\.exe"', tasks),

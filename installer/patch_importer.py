@@ -32,7 +32,7 @@ def plan(zdd, src):
             data = replace(
                 data,
                 '("vodka.exe", "game_scarlett_master.exe")',
-                '("vodka.exe", "vodka-AdminF.exe", "game_scarlett_master.exe")',
+                '("vodka.exe", "vodka-continued.exe", "vodka-AdminF.exe", "game_scarlett_master.exe")',
             )
         else:
             data = (src / name).read_text("utf8")

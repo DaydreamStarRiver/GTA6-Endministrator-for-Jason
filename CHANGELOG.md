@@ -1,5 +1,10 @@
 # AdminM v1.0.0-beta.1
 
+## AdminF v1.0.0-beta.2 · VODKA Continued 1.1.3
+
+- 女管理员单人内核、安装器和重建进程检测适配 Continued。沿用 beta.1 模型。与祀同场请使用祀 v1.0.3 的双角色安装器。
+- Updated the female runtime, installer and Importer process checks for Continued. The character file is unchanged. Use Si v1.0.3 for dual mode. AdminM remains on 0.9.0.
+
 [男管理员](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.1) · 新增面罩切换与记忆、男版独立安装，以及由男版安装器读取祀 v1.0.2 原包的双角色模式。女版发行包保持原样。
 
 [Male Endministrator](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.1) · Adds a persistent mask toggle, standalone setup and a dual installer that reads Si v1.0.2 Core. The existing female release is unchanged.

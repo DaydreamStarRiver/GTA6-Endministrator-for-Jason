@@ -9,12 +9,12 @@ import zipfile
 import runtime
 
 ROOT = runtime.ROOT
-VERSION = "v1.0.0-beta.1"
+VERSION = "v1.0.0-beta.2"
 sys.path.insert(0, str(ROOT / "installer"))
 import manage as m
 
 READMES = ["README.md", "README_zh-CN.md"]
-PREVIEWS = []
+PREVIEWS = ["media/face02.png"]
 DOCS = READMES + PREVIEWS + [
     "BUILD.md",
     "CHANGELOG.md",
