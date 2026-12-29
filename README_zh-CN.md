@@ -4,14 +4,33 @@
 
 在《GTA VI》离线故事模式中选择一位《明日方舟：终末地》管理员替换 Jason。两版都保留游戏原声，支持视线、眨眼、五元音口型及 F7 第一人称。
 
-| 选择 Core 包 | 外观和第一人称 | 单人模式 | 与祀 同场 |
-| --- | --- | --- | --- |
-| [男管理员 AdminM](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.2) | 反斜杠键 `\` 摘戴面罩，重启记忆。F7 隐藏头部和面罩 | `Install-EndminMod.ps1` → `vodka-endmin.exe` | [Si v1.0.3](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) · **只解压男版**，在男版中用 `-SiZip` 指定祀 ZIP |
-| [女管理员 AdminF](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.2) | 技术测试版外观，无面罩开关。F7 隐藏头部及部分领口 | `Install-AdminF.ps1` → `vodka-AdminF.exe` | [Si v1.0.3](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) · **只解压祀**，在祀包中用 `-AdminZip` 指定女版 ZIP |
+| 男管理员与祀 | 女管理员与祀 |
+| :---: | :---: |
+| ![开场过场中的男管理员与祀](media/dual-adminm.jpg) | ![开场过场中的女管理员与祀](media/dual-adminf.jpg) |
 
-男版和女版 beta.2 都使用 **VODKA Continued 1.1.3**。仍用 **VODKA 0.9.0** 请选 [男版 beta.1](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.1) 或 [女版 beta.1](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.1)，搭配祀 v1.0.2。下载 Core 后，用各自发行页的 `SHA256SUMS.txt` 校验。
+*截图来自 VODKA 0.9.0 上的 DualRC01 开发版。* 男版按 `\` 摘戴面罩，重启后保留选择。女版采用技术测试版造型，无面罩开关。F7 第一人称会隐藏头部，男版同时隐藏面罩，女版隐藏部分领口。
 
-> **同一时间只能装一种组合。** 男女管理员占用同一个 Jason 槽位，不能同时使用。不要叠装单人包。请使用独立 App 和独立 VicePeds Importer，不同 App 也可能共用导入脚本。切换前先在 VicePeds 恢复所有被替换的主角，退出并等重建结束。切回 原版内核，关闭启动器，用原安装包卸载。
+## 下载与安装 · VODKA Continued 1.1.3
+
+[祀 Si v1.0.3](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) · [男管理员 AdminM beta.2](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.2) · [女管理员 AdminF beta.2](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.2)
+
+按表格选一种玩法，下载对应的 **Core** 包。从解压后的 `installer` 目录运行对应脚本。双角色模式的另一份 ZIP 保持原样。
+
+| 玩法 | 解压 | 保留 ZIP | 安装脚本及参数 | 启动程序 |
+| --- | --- | --- | --- | --- |
+| 祀 | [Si](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) | — | `Install-SiMod.ps1 -CoreOnly` | `vodka-si.exe` |
+| 男管理员 | [AdminM](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.2) | — | `Install-EndminMod.ps1` | `vodka-endmin.exe` |
+| 女管理员 | [AdminF](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.2) | — | `Install-AdminF.ps1` | `vodka-AdminF.exe` |
+| 祀 + 男管理员 | **[AdminM](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.2)** | [Si](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) | `Install-Dual.ps1 -SiZip` | `vodka-dual.exe` |
+| 祀 + 女管理员 | **[Si](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3)** | [AdminF](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.2) | `Install-Dual.ps1 -AdminZip` | `vodka-dual.exe` |
+
+[双角色安装与卸载](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/blob/main/docs/DUAL.md) · [只安装祀](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/blob/main/README_zh-CN.md)
+
+两份 `Install-Dual.ps1` 同名，参数不同。请按指南填写路径，先用 `-DryRun` 预检。男女管理员共用 Jason 的位置，只能选一位。
+
+仍用 **VODKA 0.9.0** 请选 [男版 beta.1](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.1) 或 [女版 beta.1](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.1)，搭配祀 v1.0.2。下载 Core 后，用各自发行页的 `SHA256SUMS.txt` 校验。
+
+> **同一时间只能装一种组合。** 不要叠装单人包。请使用独立 App 和独立 VicePeds Importer，不同 App 也可能共用导入脚本。切换前先在 VicePeds 恢复所有被替换的主角，退出并等重建结束。切回原版内核，关闭启动器，用原安装包卸载。
 
 ## 准备环境
 
@@ -55,7 +74,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Install-Dual.ps1
 
 1. 下载[本仓库女版 Core](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.2) 和[祀 v1.0.3 Core](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3)。按各自发行页的 `SHA256SUMS.txt` 校验。**只解压祀的 ZIP**，保留 `AdminF-Core-v1.0.0-beta.2.zip` 原文件。
 2. 如已安装单人版，先在 VicePeds 恢复原版角色，退出并等待重建完成。切回旧版对应的原版内核，关闭启动器，用旧版卸载脚本还原。
-3. 在祀的解压目录中，按[双角色指南](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/blob/v1.0.3/docs/DUAL.md)用 `installer/Install-Dual.ps1` 通过 `-AdminZip` 指定女版 ZIP。先用 `-DryRun` 预检，通过后再正式安装。无需运行 `Install-AdminF.ps1` 或 `Install-SiMod.ps1`。
+3. 在祀的解压目录中，按[双角色指南](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/blob/main/docs/DUAL.md)用 `installer/Install-Dual.ps1` 通过 `-AdminZip` 指定女版 ZIP。先用 `-DryRun` 预检，通过后再正式安装。无需运行 `Install-AdminF.ps1` 或 `Install-SiMod.ps1`。
 4. 使用 `vodka-dual.exe` 启动。将 Jason 设为 `AdminF.character`、Lucia 设为 `Si.character`，按提示退出，等待重建结束再启动。
 
 卸载双角色模式时，先恢复两位主角并等待重建，切回 `vodka-continued.exe`，关闭启动器，然后用祀包里的 `Uninstall-Dual.ps1`。女版单人包及其卸载器保持原样。

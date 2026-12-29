@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT / "installer"))
 import manage as m
 
 READMES = ["README.md", "README_zh-CN.md"]
-PREVIEWS = ["media/face02.png"]
+PREVIEWS = ["media/face02.png", "media/dual-adminm.jpg", "media/dual-adminf.jpg"]
 DOCS = READMES + PREVIEWS + [
     "BUILD.md",
     "CHANGELOG.md",

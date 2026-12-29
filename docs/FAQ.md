@@ -1,4 +1,6 @@
-# 排错 / Troubleshooting
+# 女版单人排错 / AdminF standalone troubleshooting
+
+[男版 / AdminM](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/main/male/docs/FAQ.md) · [双角色 / Dual mode](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/blob/main/docs/DUAL.md)
 
 | 现象 / Symptom | 处理方法 / Action |
 | --- | --- |
