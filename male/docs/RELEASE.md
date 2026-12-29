@@ -1,18 +1,25 @@
-# AdminM v1.0.0-beta.1
+男管理员替换 Jason，适配 **VODKA Continued 1.1.3**。本次更新了单人和双角色运行时、安装器及导入器的进程检测。沿用 beta.1 的模型和表情，保留游戏原声。按 `\` 摘戴面罩，重启后记住选择。
 
-[下载男版 / Get AdminM](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.1) · [下载女版 / Get AdminF](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.1)
+[中文安装与卸载](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/README_zh-CN.md) · [English guide](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/README.md) · [素材署名 / Credits](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/CREDITS.md) · [女版 / AdminF](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.2)
 
-- 男管理员替换 Jason，支持眨眼、视线、下颌驱动的五元音混合、眉眼、面罩开关和 F7 第一人称隐藏。五元音为近似口型，未逐音素对齐。
-- 单人模式保留原版 Lucia。可选双角色模式复用 [祀 v1.0.2](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.2) 原始 Core ZIP 中的角色文件，使用男版的共享图集和双表情运行时，不改祀或女管发行包。
-- Male Endministrator replaces Jason. Gaze, blinks, brows, jaw-driven vowel blends, mask toggle and F7 clipping are included. Mouth shapes approximate speech without phoneme timing.
-- Keep stock Lucia or pair with Si using the untouched [Si v1.0.2](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.2) Core ZIP. Dual mode uses a shared atlas and two facial drivers. Neither previous release needs updating.
-- 双人贴图精度可能变化。未穷尽所有服装、战斗、驾驶及长时间流程。**测试提示**　最终四轮实测关闭窗口时均出现挂起超时，运行时随后终止进程。存档完整性未经验证，请保留独立备份。
-- Dual texture resolution may vary. Outfits, combat, driving and long sessions have limited coverage. **Testing note**　In all four final runs, closing the window triggered a suspend timeout and the runtime ended the process. Save integrity is unverified. Keep separate backups.
+### 安装
 
-[中文安装](../README_zh-CN.md) · [English setup](../README.md) · [素材与许可 / Credits](../CREDITS.md)
+下载并解压 `AdminM-Core-v1.0.0-beta.2.zip`。升级前先用原包还原角色、完成重建并卸载。保留 Continued 1.1.3 配套的 `shader-replace`。
 
-## 实测修订 / Runtime revision
+- **男管理员 + 原版 Lucia**　运行 `Install-EndminMod.ps1`，使用 `vodka-endmin.exe` 启动。
+- **男管理员 + 祀**　另下 [祀 v1.0.3 Core](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3)，保持 ZIP 原样。在男版包内运行 `Install-Dual.ps1`，用 `-SiZip` 指定祀 ZIP，使用 `vodka-dual.exe` 启动。也支持原版 `Si-Core-v1.0.2.zip`。两种模式只选其一。
 
-单人和双角色使用相同的男管表情驱动，按男管眼位校准视线。运行时基线标识沿用 Endmin-v1.0.0 和 DualRC01，发行包版本以本说明与 SHA256SUMS.txt 为准。
+关窗可能出现挂起超时，存档完整性未经验证。请使用独立测试存档。双角色共用图集，部分贴图精度可能降低。
 
-Both modes share the calibrated male gaze driver. Runtime identifiers retain their Endmin-v1.0.0 and DualRC01 baseline names. Refer to this release and SHA256SUMS.txt for the package version.
+### English
+
+AdminM replaces Jason on **VODKA Continued 1.1.3**. Both runtimes, the installers and Importer process checks have been updated. The beta.1 model, facial animation and original game audio are unchanged. Press `\` to toggle the mask. The setting persists.
+
+Restore stock characters, finish rebuilding and uninstall with the previous package before upgrading. Keep the matching `shader-replace` folder. Extract only `AdminM-Core-v1.0.0-beta.2.zip` and choose one mode.
+
+- **Stock Lucia**　Use `Install-EndminMod.ps1` and launch `vodka-endmin.exe`.
+- **With Si**　Pass the untouched [Si v1.0.3 Core ZIP](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) to AdminM’s `Install-Dual.ps1` with `-SiZip` and launch `vodka-dual.exe`. The original v1.0.2 Si Core ZIP also works.
+
+Closing the window may trigger a suspend timeout. Save integrity is unverified. Use separate test saves. The shared atlas may reduce texture detail in dual mode.
+
+`AdminM-Source-v1.0.0-beta.2.zip` contains the corresponding sources and build instructions. Verify both archives against `SHA256SUMS.txt`.

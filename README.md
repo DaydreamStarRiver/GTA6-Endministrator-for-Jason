@@ -1,15 +1,15 @@
 # Endministrator for Jason · Male and female editions
 
-[简体中文](README_zh-CN.md) · [Male setup and removal](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.1/male/README.md) · [Male release notes](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.1/male/docs/RELEASE.md) · [Female release notes](docs/RELEASE.md) · [Credits](CREDITS.md)
+[简体中文](README_zh-CN.md) · [Male setup and removal](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/README.md) · [Male release notes](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/docs/RELEASE.md) · [Female release notes](docs/RELEASE.md) · [Credits](CREDITS.md)
 
 Choose one Endministrator from *Arknights: Endfield* to replace Jason in *GTA VI* offline story mode. Both editions keep the original audio and support gaze, blinks, five vowel shapes and F7 first-person view.
 
 | Core download | Appearance and F7 | Standalone | With Si |
 | --- | --- | --- | --- |
-| [Male · AdminM](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.1) | Press `\` to toggle the mask. The choice persists. F7 hides the head and mask. | `Install-EndminMod.ps1` → `vodka-endmin.exe` | [Si v1.0.2](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.2) · **Extract only AdminM**. Pass the Si ZIP to AdminM with `-SiZip`. |
+| [Male · AdminM](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.2) | Press `\` to toggle the mask. The choice persists. F7 hides the head and mask. | `Install-EndminMod.ps1` → `vodka-endmin.exe` | [Si v1.0.3](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) · **Extract only AdminM**. Pass the Si ZIP to AdminM with `-SiZip`. |
 | [Female · AdminF](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.2) | Technical test model without a mask toggle. F7 hides the head and part of the collar. | `Install-AdminF.ps1` → `vodka-AdminF.exe` | [Si v1.0.3](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) · **Extract only Si**. Pass the AdminF ZIP to Si with `-AdminZip`. |
 
-Use **Continued 1.1.3** for AdminF beta.2. AdminM beta.1 stays on **VODKA 0.9.0**. For the female edition on 0.9.0, use [AdminF beta.1](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.1) with Si v1.0.2. Download Core and check each ZIP against its own `SHA256SUMS.txt`.
+Both beta.2 editions use **VODKA Continued 1.1.3**. For **VODKA 0.9.0** use [AdminM beta.1](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/adminm-v1.0.0-beta.1) or [AdminF beta.1](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/releases/tag/v1.0.0-beta.1) with Si v1.0.2. Check each Core ZIP against the `SHA256SUMS.txt` from its release.
 
 > **Choose one combination at a time.** Both editions occupy Jason’s slot. Never stack standalone packages. Use a dedicated App and VicePeds Importer. Separate Apps can share one Importer. Before switching, restore every replaced character, exit and wait for the rebuild. Switch to the stock runtime, close the launcher and uninstall using the previous package.
 
@@ -17,7 +17,7 @@ Use **Continued 1.1.3** for AdminF beta.2. AdminM beta.1 stays on **VODKA 0.9.0*
 
 Windows 10/11 x64, PowerShell, Python 3.11 or newer, Xbox game data 1.0.2.1 and the following components.
 
-- [VODKA Continued 1.1.3](https://codefloe.com/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.3) · For AdminF beta.2 keep the matching `shader-replace` folder.
+- [VODKA Continued 1.1.3](https://codefloe.com/ClemEsBot1/vodka-continued/releases/tag/vodka-continued-1.1.3) · Both editions require the matching `shader-replace` folder.
 - [VicePeds](https://github.com/FrosttysBots/VicePeds) + Importer 1.0.4 + Pillow
 - [ViceHook](https://github.com/0x000NULL/vicehook) + Custom Characters + [vicerpf-modloader](https://github.com/0x000NULL/vicerpf-modloader)
 
@@ -25,21 +25,21 @@ Confirm that the original characters load first. Use isolated test data, keep ba
 
 ## Male Endministrator · Standalone or with Si
 
-Extract `AdminM-Core-v1.0.0-beta.1.zip` and open PowerShell there. Dual mode requires the unmodified `Si-Core-v1.0.2.zip`. Edit the paths and **choose one installation command**. After a successful preflight repeat that command without `-DryRun`.
+Extract `AdminM-Core-v1.0.0-beta.2.zip` and open PowerShell there. This example uses the original `Si-Core-v1.0.3.zip`. The v1.0.2 ZIP is also accepted. Edit the paths and **choose one installation command**. After a successful preflight repeat that command without `-DryRun`.
 
 ~~~powershell
 $app = 'D:\Test\VODKA\App'
 # Standalone
 powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Install-EndminMod.ps1 -Vodka $app -DryRun
 # Male Endministrator and Si
-powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Install-Dual.ps1 -Vodka $app -SiZip 'D:\Downloads\Si-Core-v1.0.2.zip' -DryRun
+powershell -NoProfile -ExecutionPolicy Bypass -File .\installer\Install-Dual.ps1 -Vodka $app -SiZip 'D:\Downloads\Si-Core-v1.0.3.zip' -DryRun
 ~~~
 
-Launch `vodka-endmin.exe` for standalone or `vodka-dual.exe` for dual mode. In VicePeds assign `Endmin.character` to Jason. Leave Lucia unchanged or select `Si.character` in dual mode. Exit as prompted, wait for rebuilding and restart. For dual removal use `Uninstall-Dual.ps1` **from AdminM**. [Full instructions](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.1/male/README.md)
+Launch `vodka-endmin.exe` for standalone or `vodka-dual.exe` for dual mode. In VicePeds assign `Endmin.character` to Jason. Leave Lucia unchanged or select `Si.character` in dual mode. Exit as prompted, wait for rebuilding and restart. For dual removal use `Uninstall-Dual.ps1` **from AdminM**. [Full instructions](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/README.md)
 
-The original male PMX was sourced online. Some third-party textures come from Hypergryph. The character is from *Arknights: Endfield* by Hypergryph and was adapted by DaydreamStarRiver. This is a free, non-commercial mod. Please do not distribute the model separately. [Male credits](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.1/male/CREDITS.md)
+The original male PMX was sourced online. Some third-party textures come from Hypergryph. The character is from *Arknights: Endfield* by Hypergryph and was adapted by DaydreamStarRiver. This is a free, non-commercial mod. Please do not distribute the model separately. [Male credits](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/CREDITS.md)
 
-**Male test coverage**　Both modes were tested in the opening scene, including gaze and mouth motion. Mask switching, persistence, F7 transitions as the male Endministrator and rollback were verified. All four final runs timed out during suspension on window close. The runtime then ended the process. Save integrity is unverified. Keep independent backups.
+**Male test coverage**　Opening facial animation and uninstall were tested in both modes. Mask and first-person transitions were checked offline on the mesh buffers. Closing the window can time out during suspension. Save integrity is unverified. Use separate test saves.
 
 ## Female Endministrator · Technical test model
 

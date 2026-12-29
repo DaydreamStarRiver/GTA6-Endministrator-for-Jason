@@ -1,4 +1,4 @@
-"""Verify the supplied Si v1.0.2 Core ZIP, then extract only its pinned character."""
+"""Verify the supplied Si v1.0.2 or v1.0.3 Core ZIP, then extract only its pinned character."""
 import argparse
 from contextlib import contextmanager
 from pathlib import Path
@@ -11,6 +11,12 @@ import zipfile
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import manage
+
+
+SI_ARCHIVES = frozenset({
+    "5df662298009232a8029c627e1e440e6ca3b0b60748af4a5d128f4ad5eeab812",  # v1.0.2
+    "cf61b7c53c6c18ff608429b77c641fe4932d7d71098f0edf9d3178a8d4f9e697",  # v1.0.3
+})
 
 
 def extract_model(archive, name, dest):
@@ -30,7 +36,7 @@ def assemble(si):
     source = HERE.parents[1] / "payload/dual"
     male = HERE.parents[1] / "payload/core/Endmin.character"
     manage.need(manage.sha(manage.plain(male)) == "43b32309b47ce9166a7c2bcb15b07f6811a92ed1804ada5c75c8f932c0f84327", "Wrong Endmin.character")
-    manage.need(manage.sha(manage.plain(si)) == "5df662298009232a8029c627e1e440e6ca3b0b60748af4a5d128f4ad5eeab812", "Expected original Si-Core-v1.0.2.zip")
+    manage.need(manage.sha(manage.plain(si)) in SI_ARCHIVES, "Expected the original Si Core ZIP from v1.0.3 or v1.0.2")
     manage.need(shutil.disk_usage(tempfile.gettempdir()).free > 256 * 1024**2, "Free 256 MiB in TEMP first")
     with tempfile.TemporaryDirectory(prefix="dual-import-") as tmp:
         core = Path(tmp) / "core"

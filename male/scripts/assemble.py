@@ -1,4 +1,4 @@
-"""AdminM RC01. Build each payload from the matching runtime output and the pinned character."""
+"""AdminM beta.2. Build each payload from the matching runtime output and the pinned character."""
 from pathlib import Path
 import hashlib,json,shutil,sys,zipfile
 ROOT=Path(__file__).resolve().parents[1]
@@ -33,13 +33,13 @@ def archive(player,out):
  out.mkdir(parents=True,exist_ok=False)
  sums=''
  for group,src in [('Core',player),('Source',ROOT)]:
-  name='AdminM-'+group+'-v1.0.0-beta.1.zip'
+  name='AdminM-'+group+'-v1.0.0-beta.2.zip'
   with zipfile.ZipFile(out/name,'x',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
    for p in sorted(src.rglob('*')):
     n=p.relative_to(src)
     if p.is_file() and not set(n.parts)&{'.git','__pycache__'} and p.suffix!='.pyc':
      data=p.read_bytes()
-     z.writestr(zipfile.ZipInfo(n.as_posix(),(2026,12,27,0,0,0)),data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=6)
+     z.writestr(zipfile.ZipInfo(n.as_posix(),(2026,12,29,0,0,0)),data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=6)
   sums+=sha(out/name)+'  '+name+'\n'
  (out/'SHA256SUMS.txt').write_text(sums,encoding='ascii',newline='\n')
 if __name__=='__main__':

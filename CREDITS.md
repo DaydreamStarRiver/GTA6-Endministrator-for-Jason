@@ -15,6 +15,6 @@ This free, non-commercial adaptation includes format conversion, fitting, riggin
 
 ## 男管理员 / Male Endministrator
 
-男管原始 PMX 来源于互联网。部分第三方贴图来源于鹰角网络。角色出自鹰角网络《明日方舟：终末地》，由 DaydreamStarRiver 适配。免费非商业，请勿单独分发模型。 [男版完整署名](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.1/male/CREDITS.md)
+男管原始 PMX 来源于互联网。部分第三方贴图来源于鹰角网络。角色出自鹰角网络《明日方舟：终末地》，由 DaydreamStarRiver 适配。免费非商业，请勿单独分发模型。 [男版完整署名](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/CREDITS.md)
 
-The original male PMX was sourced online. Some third-party textures come from Hypergryph. The character is from *Arknights: Endfield* by Hypergryph and was adapted by DaydreamStarRiver. This is a free, non-commercial mod. Please do not distribute the model separately. [Full male credits](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.1/male/CREDITS.md)
+The original male PMX was sourced online. Some third-party textures come from Hypergryph. The character is from *Arknights: Endfield* by Hypergryph and was adapted by DaydreamStarRiver. This is a free, non-commercial mod. Please do not distribute the model separately. [Full male credits](https://github.com/DaydreamStarRiver/GTA6-Endministrator-for-Jason/blob/adminm-v1.0.0-beta.2/male/CREDITS.md)

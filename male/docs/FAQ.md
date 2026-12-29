@@ -13,5 +13,5 @@ Two App folders can share an Importer. Use the original uninstaller after restor
 Look for the line above in the rebuild log. Changing the executable alone does not update built textures.
 
 **校验 / Verification**  
-用 PowerShell `Get-FileHash -Algorithm SHA256` 对照当前目录的 SHA256SUMS.txt。解压后执行 `python -I -B .\installer\manage.py verify` 检查单人文件，双人模式用 `python -I -B .\installer\dual\pair.py --si "D:\Downloads\Si-Core-v1.0.2.zip"` 验证合装文件，不提供 App 参数不会安装。  
+用 PowerShell `Get-FileHash -Algorithm SHA256` 对照当前目录的 SHA256SUMS.txt。解压后执行 `python -I -B .\installer\manage.py verify` 检查单人文件，双人模式用 `python -I -B .\installer\dual\pair.py --si "D:\Downloads\Si-Core-v1.0.3.zip"` 验证合装文件，不提供 App 参数不会安装。
 Compare SHA-256 before extracting. The first Python command checks standalone files. The second verifies the dual payload without installing when no App is provided.

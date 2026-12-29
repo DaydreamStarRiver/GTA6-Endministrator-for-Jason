@@ -8,4 +8,4 @@ The original male PMX was sourced online. Some third-party textures come from Hy
 
 The character file is adapted for VicePeds. The original PMX and Si character are excluded. The code license does not cover models, textures or character rights.
 
-[祀单独下载 / Get Si separately](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.2) · [祀原模型 / Si by cy174](https://www.aplaybox.com/details/model/XDSY7uSnrc9V) · [程序及依赖 / Third-party notices](THIRD_PARTY_NOTICES.md)
+[祀单独下载 / Get Si separately](https://github.com/DaydreamStarRiver/GTA6-Si-for-Lucia/releases/tag/v1.0.3) · [祀原模型 / Si by cy174](https://www.aplaybox.com/details/model/XDSY7uSnrc9V) · [程序及依赖 / Third-party notices](THIRD_PARTY_NOTICES.md)
